@@ -1,4 +1,4 @@
-# flutter_gex_dersleri
+# gelir gider takip uygulaması
 
 A new Flutter project.
 
